@@ -112,7 +112,7 @@ Maven-artefaktene og npm-pakken publiseres i hvert sitt steg, slik at en feil mo
 
 ### Teknologier
 
-* Java 21
+* Java 25
 * Kotlin Multiplatform 2.4 med kotlinx.serialization
 * Jackson 3 (`tools.jackson`)
 * Gradle
